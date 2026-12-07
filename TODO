@@ -16,6 +16,8 @@ Do all /questions
 
 Get Claude working on the proxy containerization problem
 
+Migrate Bidet from Electron to Tauri
+
 ---
 
 Add self-deployment warning to README
